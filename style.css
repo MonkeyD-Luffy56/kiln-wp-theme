@@ -116,7 +116,7 @@ h3 { font-size: 1.3rem; margin: 0 0 .3em; }
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 26px; }
 .card { background: var(--kiln-card); border: 1px solid var(--kiln-line); border-radius: var(--kiln-radius); overflow: hidden; display: flex; flex-direction: column; transition: transform .2s ease, box-shadow .2s ease; }
 .card:hover { transform: translateY(-4px); box-shadow: 0 18px 40px -20px rgba(23,20,15,.35); }
-.card__media { aspect-ratio: 4 / 3; background: linear-gradient(135deg, var(--kiln-accent), #ffd2a6); display: grid; place-items: center; font-family: var(--kiln-serif); font-size: 3rem; color: var(--kiln-ink); }
+.card__media { text-decoration: none; aspect-ratio: 4 / 3; background: linear-gradient(135deg, var(--kiln-accent), #ffd2a6); display: grid; place-items: center; font-family: var(--kiln-serif); font-size: 3rem; color: var(--kiln-ink); }
 .card__media img { width: 100%; height: 100%; object-fit: cover; }
 .card__body { padding: 22px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
 .card__body a { text-decoration: none; }
@@ -171,6 +171,11 @@ h3 { font-size: 1.3rem; margin: 0 0 .3em; }
 .footer__big a { text-decoration-color: var(--kiln-accent); }
 .footer__bottom { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; border-top: 1px solid #3a352c; padding-top: 22px; margin-top: 40px; font-size: .88rem; color: #b9b1a2; }
 .widget-area { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 30px; }
+
+/* Keep the sticky header below the WordPress admin bar */
+.admin-bar .site-header { top: 32px; }
+@media (max-width: 782px) { .admin-bar .site-header { top: 46px; } }
+@media (max-width: 600px) { .admin-bar .site-header { top: 0; } }
 
 /* WordPress core classes */
 .alignwide { width: min(100vw - 40px, var(--kiln-max)); }

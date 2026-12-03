@@ -1,10 +1,19 @@
 {
 	"$schema": "https://playground.wordpress.net/blueprint-schema.json",
 	"landingPage": "/",
-	"preferredVersions": { "php": "8.2", "wp": "latest" },
-	"features": { "networking": true },
+	"preferredVersions": {
+		"php": "8.2",
+		"wp": "latest"
+	},
+	"features": {
+		"networking": true
+	},
 	"steps": [
-		{ "step": "login", "username": "admin", "password": "password" },
+		{
+			"step": "login",
+			"username": "admin",
+			"password": "password"
+		},
 		{
 			"step": "installTheme",
 			"themeData": {
@@ -13,7 +22,9 @@
 				"ref": "main",
 				"path": "/"
 			},
-			"options": { "activate": true }
+			"options": {
+				"activate": true
+			}
 		},
 		{
 			"step": "setSiteOptions",
@@ -25,7 +36,7 @@
 		},
 		{
 			"step": "runPHP",
-			"code": "<?php require '/wordpress/wp-load.php'; delete_option( 'kiln_demo_done' ); kiln_create_demo_content(); flush_rewrite_rules();"
+			"code": "<?php require '/wordpress/wp-load.php'; delete_option( 'kiln_demo_done' ); kiln_create_demo_content(); set_theme_mod( 'kiln_contact_email', 'tanmayshivsharan2008@gmail.com' ); $w = get_option( 'sidebars_widgets', array() ); $w['footer-1'] = array(); update_option( 'sidebars_widgets', $w ); flush_rewrite_rules();"
 		}
 	]
 }

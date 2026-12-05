@@ -56,4 +56,4 @@ kiln/
 - AJAX enquiry submit with a REST endpoint
 
 ---
-Built by [Tanmay Shivsharan](https://tanmay-shivsharan.vercel.app). I used Claude as a pair programmer, and reviewed and tested all of the code myself.
+Built by [Tanmay Shivsharan](https://tanmay-shivsharan.vercel.app).
